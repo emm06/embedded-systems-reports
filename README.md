@@ -1,6 +1,6 @@
 # Embedded Systems Reports
 
-Selected reports from CSCI 497I, Embedded and Real-Time Systems, at Western Washington University (Fall 2026).
+Reports from CSCI 497I, Embedded Systems, at Western Washington University (Fall 2026).
 
 | Report | Summary |
 | --- | --- |
