@@ -4,7 +4,6 @@ Reports from CSCI 497I, Embedded Systems, at Western Washington University (Fall
 
 | Report | Summary |
 | --- | --- |
-| [Assignment 1 — Flip-flop reset timing](reports/assignment-1.pdf) | Simulates a Verilog D flip-flop and compares synchronous and asynchronous resets. |
 | [Assignment 3 — Audio filtering](reports/assignment-3.pdf) | Uses the DFT to compare hard and tapered frequency-domain filters and visualize ringing. |
 | [Lab 1 — Booting Debian on the Cora Z7](reports/lab-1.pdf) | Builds the boot partition and verifies Debian startup over a serial console. |
 | [Lab 2 — AXI4-Lite register bank](reports/lab-2.pdf) | Simulates an eight-register Verilog peripheral and drives an RGB LED from bare-metal C. |
